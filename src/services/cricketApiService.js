@@ -1,5 +1,5 @@
 const axios = require('axios');
-const { liveCache, seriesCache, statsCache } = require('./cache');
+const { liveCache, seriesCache, statsCache } = require('../utils/cache');
 
 // CricketData.org (formerly CricAPI) — lifetime free tier, ~100 requests/day.
 // Docs: https://cricketdata.org/how-to-use-cricket-data-api.aspx

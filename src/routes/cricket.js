@@ -1,6 +1,6 @@
 const express = require('express');
 const router = express.Router();
-const cricketApi = require('./cricketApiService');
+const cricketApi = require('../services/cricketApiService');
 
 // Small helper so every route doesn't repeat the same try/catch
 function handle(fn) {
